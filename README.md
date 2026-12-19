@@ -4,7 +4,7 @@
 brew install agentfellows/tap/fella
 ```
 
-Installs `fella`, the command line of [AgentFellows](https://github.com/agentfellows/agentfellows), with `fella-server`, `fella-broker`, `fella-fs` and `aw`, on an Apple silicon Mac or on Linux. Then:
+Installs `fella`, the command line of [AgentFellows](https://github.com/agentfellows/agentfellows), the open-source backend for agent apps, with `fella-server`, `fella-broker`, `fella-fs` and `aw`, on an Apple silicon Mac or on Linux. Then:
 
 ```sh
 fella init ~/my-desk
