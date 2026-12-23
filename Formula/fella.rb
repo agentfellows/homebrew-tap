@@ -2,25 +2,25 @@
 class Fella < Formula
   desc "Open-source backend for agent apps"
   homepage "https://github.com/agentfellows/agentfellows"
-  version "0.4.2"
+  version "0.4.3"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/agentfellows/agentfellows/releases/download/v0.4.2/fella-v0.4.2-aarch64-apple-darwin.tar.gz"
-      sha256 "3425ad5f136722d45cd6ad1ea7e3864ac33cc8ac577ff8cabdb8b5a0f3b4612a"
+      url "https://github.com/agentfellows/agentfellows/releases/download/v0.4.3/fella-v0.4.3-aarch64-apple-darwin.tar.gz"
+      sha256 "663b7c25293caca7411830813865674669433c61d76856a75b7ec470ba07e287"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/agentfellows/agentfellows/releases/download/v0.4.2/fella-v0.4.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "460defcd59de03714eb1631e62100d9ee22085bfe4aa55e0be8c72ae9b0d1627"
+      url "https://github.com/agentfellows/agentfellows/releases/download/v0.4.3/fella-v0.4.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8c0ece880bfe98f5e191e2f2fb1b06a329bd85341e3d7ed48439f79a008f956d"
     end
     on_intel do
-      url "https://github.com/agentfellows/agentfellows/releases/download/v0.4.2/fella-v0.4.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3678e6d79669537b7535f8a60d36438eb199aa14cb15cb6fc570d4d3b4478051"
+      url "https://github.com/agentfellows/agentfellows/releases/download/v0.4.3/fella-v0.4.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "846cbe66b51ab5b0e43d9f1e21df69137af7fc485f40826c443e2287faab9a78"
     end
   end
 
@@ -30,10 +30,10 @@ class Fella < Formula
 
   def caveats
     <<~EOS
-      Docker must be running, and you need a model: Ollama, or an API key.
+      fella is installed. To make your first system and start it, follow
+      the quickstart from its second step:
 
-        fella init ~/my-desk
-        fella up --foreground -c ~/my-desk/fella.toml
+        https://agentfellows.dev/docs/quickstart.html#2-make-a-system
     EOS
   end
 
