@@ -2,25 +2,25 @@
 class Fella < Formula
   desc "Open-source backend for agent apps"
   homepage "https://github.com/agentfellows/agentfellows"
-  version "0.5.0"
+  version "0.6.0"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/agentfellows/agentfellows/releases/download/v0.5.0/fella-v0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d12eba48d2c3ce311b8d233ac552322f70ca6f7bd4ff66b6a2d93580efc75a99"
+      url "https://github.com/agentfellows/agentfellows/releases/download/v0.6.0/fella-v0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "61736ceb3d1be25f9151b654f1f1323c3fe12739858a5c416b8ace1855d419e7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/agentfellows/agentfellows/releases/download/v0.5.0/fella-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3fbdd7571a954a24172b99b4e5748544e938406337d09841c0fbdaec5f752ce4"
+      url "https://github.com/agentfellows/agentfellows/releases/download/v0.6.0/fella-v0.6.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "faf4b7dd2a045baa70150df9ccf6baafc489b61a5777776bcbb784eecce1fa69"
     end
     on_intel do
-      url "https://github.com/agentfellows/agentfellows/releases/download/v0.5.0/fella-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f7559c9c285517ed15dee83d89917d603dcb81d79679a319d48697e2a12f8847"
+      url "https://github.com/agentfellows/agentfellows/releases/download/v0.6.0/fella-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8e664070e6eb6a35ee8e782f8060725336208d752ce15a0496bf60ea661cf310"
     end
   end
 
